@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.venv/\nvenv/\n.env\n.env.*\n!.env.example\n.DS_Store\n.vscode/\n.idea/\n.pytest_cache/\ndist/\nbuild/\n
